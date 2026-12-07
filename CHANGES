@@ -1,5 +1,10 @@
 Version 0.3013:
 - Fix minimum perl version
+- Don't call can_run() without a command, which crashes on Cygwin. Also handle
+  programs with no default, and "PROGRAM=" on the command line, without
+  passing an undefined path around.
+  https://rt.cpan.org/Ticket/Display.html?id=127386
+  Thanks to ptizoom for the report.
 
 Version 0.3012:
 - Fix Makefile.PL warning
