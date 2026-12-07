@@ -5,6 +5,8 @@ Version 0.3013:
   passing an undefined path around.
   https://rt.cpan.org/Ticket/Display.html?id=127386
   Thanks to ptizoom for the report.
+- When the user enters the same program that can't be run twice, use it as
+  the warning says, instead of returning no path for it.
 
 Version 0.3012:
 - Fix Makefile.PL warning

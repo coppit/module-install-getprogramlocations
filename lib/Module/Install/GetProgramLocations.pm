@@ -228,6 +228,9 @@ sub _prompt_user_for_program_locations
       }
 
       warn "Using anyway\n";
+
+      $program_info{$program_name} =
+        { path => $choice, type => undef, version => undef };
     }
     else
     {
